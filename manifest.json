@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "KP Call Queue \u2014 Local Dialer",
+  "version": "0.1.0",
+  "description": "Local JSON call queue and manual call outcomes for Dialpad. No external services.",
+  "permissions": [
+    "storage"
+  ],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://dialpad.com/app/*"
+      ],
+      "js": [
+        "src/core.js",
+        "src/export.js",
+        "src/dialpad.js",
+        "src/widget.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "KP Call Queue \u2014 local files"
+  }
+}

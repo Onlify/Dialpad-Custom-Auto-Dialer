@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KP Call Queue · Local files</title><link rel="stylesheet" href="src/files.css"></head>
+<body><main>
+  <header><div class="eyebrow">KP CALL QUEUE</div><h1>Local JSON files</h1><p>Link a working file so every saved outcome also updates a JSON file on your computer. Nothing is uploaded to a server.</p></header>
+  <section><h2>Current queue</h2><p id="queue">Loading…</p><p id="file"></p><div class="buttons"><button id="sync">Reconnect and sync</button><button id="unlink">Unlink file</button><button id="export">Export JSON copy</button></div></section>
+  <section><h2>Choose a working file</h2><p>Import an existing JSON file and let the extension update it. Make a backup if you want to preserve the original.</p><button id="import" class="primary">Open JSON &amp; link</button><hr><p>Already uploaded a queue? Save it to a new working file and link it for future changes.</p><button id="save" class="primary">Save current as &amp; link</button></section>
+  <p id="notice" role="status" aria-live="polite"></p><small>Local Chrome storage remains the fallback if a file is moved or permission is lost. Return to the Dialpad app after linking.</small>
+</main><script src="src/core.js"></script><script src="src/file-store.js"></script><script src="src/export.js"></script><script src="src/files-page.js"></script></body></html>
